@@ -1,0 +1,56 @@
+
+:root{
+    --bg-start:#eb7474;
+    --bg-end:#010516;
+    --card-bg:#ffffff;
+    --muted:#374151;
+    --accent:#110c75;
+    --border:#042555;
+    --radius:12px;
+}
+
+html,body{height:100%}
+body{
+    font-family:'Segoe UI', Arial, sans-serif;
+    margin:0;
+    background:linear-gradient(135deg,var(--bg-start) 0%, var(--bg-end) 100%);
+    display:flex;align-items:center;justify-content:center;
+    -webkit-font-smoothing:antialiased;
+}
+
+.register-container{
+    width:100%;max-width:420px;background:var(--card-bg);padding:28px;border-radius:var(--radius);
+    box-shadow:0 10px 30px rgba(12, 57, 160, 0.12);display:flex;flex-direction:column;gap:14px;box-sizing:border-box
+}
+
+.register-container h2{margin:0;font-size:20px;color:#0f172a;text-align:center}
+
+.register-container form{display:flex;flex-direction:column;gap:12px;width:100%}
+.form-group{display:flex;flex-direction:column}
+.register-container label{font-size:14px;color:var(--muted);margin-bottom:6px}
+
+.register-container input[type='text'],
+.register-container input[type='email'],
+.register-container input[type='password']{
+    padding:10px 12px;border:1px solid var(--border);border-radius:8px;font-size:15px;outline:none;transition:box-shadow .12s,border-color .12s;width:100%;
+}
+.register-container input:focus{border-color:var(--accent);box-shadow:0 4px 14px rgba(99,102,241,.12)}
+
+.help-text{font-size:13px;color:#6b7280;margin-top:6px}
+
+.register-container .actions{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.register-container button{background:var(--accent);color:#fff;border:none;padding:11px;border-radius:10px;font-weight:600;cursor:pointer}
+.register-container button.secondary{background:transparent;border:1px solid var(--border);color:var(--muted)}
+.register-container button:hover{filter:brightness(.98)}
+
+.register-container a{display:block;text-align:center;color:var(--accent);text-decoration:none;font-weight:600}
+.register-container a:hover{text-decoration:underline}
+
+@media (max-width:420px){
+    .register-container{padding:20px;border-radius:10px}
+}
+
+/* Notes for maintainers:
+   - Keep HTML selectors: .register-container, form, .form-group, input, button, a
+   - Use the .actions wrapper for submit links/buttons to align spacing
+*/

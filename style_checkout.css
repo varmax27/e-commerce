@@ -1,0 +1,54 @@
+:root{
+    --bg:#f7f8fb;
+    --card:#ffffff;
+    --muted:#374151;
+    --accent:#16a34a; /* green */
+    --accent-2:#059669;
+    --border:#e6e7eb;
+    --radius:10px;
+    --container:1100px;
+}
+
+html,body{height:100%}
+body{font-family:Inter, 'Segoe UI', Arial, sans-serif;background:var(--bg);margin:0;padding:24px}
+
+.container{max-width:var(--container);margin:0 auto;padding:0 16px}
+
+h2{text-align:center;color:#0f172a;margin:18px 0}
+
+/* Cart table */
+.cart-table{width:100%;border-collapse:collapse;background:var(--card);box-shadow:0 6px 20px rgba(2,6,23,.04);border-radius:8px;overflow:hidden}
+.cart-table th,.cart-table td{padding:12px 14px;border-bottom:1px solid var(--border);text-align:left}
+.cart-table th{background:#f3f4f6;color:var(--muted);font-weight:700}
+.cart-table tr:last-child td{border-bottom:0}
+.cart-table .price{color:var(--accent);font-weight:700}
+
+.cart-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:18px}
+.cart-actions .btn{padding:10px 16px;border-radius:8px;border:none;cursor:pointer}
+.cart-actions .btn.checkout{background:var(--accent);color:#fff}
+.cart-actions .btn.continue{background:transparent;border:1px solid var(--border);color:var(--muted)}
+
+/* Checkout form */
+.checkout-form{max-width:520px;margin:18px auto;background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,.04)}
+.checkout-form label{display:block;margin-bottom:6px;color:var(--muted);font-weight:600}
+.checkout-form input[type='text'],.checkout-form input[type='email'],.checkout-form textarea{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;margin-bottom:12px;box-sizing:border-box}
+.checkout-form textarea{min-height:90px}
+.checkout-form .row{display:flex;gap:12px}
+.checkout-form .col{flex:1}
+
+.summary{max-width:360px;margin:18px auto;background:var(--card);padding:16px;border-radius:12px;border:1px solid var(--border)}
+.summary .total{font-size:18px;font-weight:800;color:var(--accent)}
+
+button[type='submit']{background:var(--accent);color:#fff;border:none;padding:10px 16px;border-radius:8px;cursor:pointer}
+button[type='submit']:hover{background:var(--accent-2)}
+
+@media (min-width:900px){
+    .checkout-grid{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}
+}
+
+@media (max-width:640px){
+    .cart-table th,.cart-table td{padding:10px}
+    .checkout-form{padding:14px}
+}
+
+/* Keep selectors used in checkout templates: table/.cart-table, form/.checkout-form, .summary, button[type='submit'] */

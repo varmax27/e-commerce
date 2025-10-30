@@ -1,0 +1,44 @@
+:root{
+  --bg-start:#74ebd5;
+  --bg-end:#ACB6E5;
+  --card:#ffffff;
+  --muted:#475569;
+  --accent:#6c63ff;
+  --success:#10b981;
+  --border:#d1d5db;
+  --radius:10px;
+  --shadow:0 8px 26px rgba(2,6,23,.08);
+}
+
+html,body{height:100%}
+body{
+  margin:0;padding:0;font-family:'Segoe UI', Arial, sans-serif;background:linear-gradient(135deg,var(--bg-start) 0%, var(--bg-end) 100%);
+  display:flex;align-items:center;justify-content:center;padding:24px;
+}
+
+.login-container,
+.login-box{width:100%;max-width:420px;background:var(--card);padding:26px;border-radius:12px;box-shadow:var(--shadow);box-sizing:border-box}
+
+.login-container h2,
+.login-box h2{margin:0 0 12px 0;font-size:20px;color:#0f172a;text-align:center}
+
+label{display:block;margin-bottom:6px;font-size:14px;color:var(--muted)}
+
+input[type='text'],input[type='email'],input[type='password']{width:100%;padding:10px;border:1px solid var(--border);border-radius:8px;margin-bottom:12px;font-size:14px;box-sizing:border-box}
+input:focus{border-color:var(--accent);outline:none;box-shadow:0 6px 18px rgba(99,102,241,.08)}
+
+.error{color:#e11d48;font-size:14px;text-align:center;margin-bottom:8px}
+
+button{width:100%;padding:11px;border-radius:10px;border:none;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+button.secondary{background:transparent;border:1px solid var(--border);color:var(--muted)}
+button:hover{filter:brightness(.98)}
+
+.extra{text-align:center;margin-top:14px;font-size:14px}
+.extra a{color:var(--success);text-decoration:none;font-weight:600}
+.extra a:hover{text-decoration:underline}
+
+@media (max-width:420px){
+  .login-container,.login-box{padding:18px}
+}
+
+/* Keep selectors used by login template: .login-container, .login-box, label, input, .error, button, .extra */

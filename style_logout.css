@@ -1,0 +1,36 @@
+:root{
+    --bg-start:#7e0b5b;
+    --bg-end:#1619d4;
+    --card:#ffffff;
+    --muted:#0c0533;
+    --accent:#6c63ff;
+    --btn-radius:8px;
+    --shadow:0 8px 26px rgba(2,6,23,.12);
+}
+
+html,body{height:100%}
+body{
+    margin:0;font-family:'Segoe UI',Arial,sans-serif;background:linear-gradient(135deg,var(--bg-start) 0%,var(--bg-end) 100%);
+    display:flex;align-items:center;justify-content:center;padding:24px;
+}
+
+.logout-container{
+    width:100%;max-width:420px;background:var(--card);padding:26px;border-radius:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px;align-items:center;box-sizing:border-box
+}
+
+.logout-container h2{margin:0;font-size:20px;color:#0f172a;font-weight:700}
+.logout-container p{margin:0;color:var(--muted);text-align:center;font-size:15px}
+
+.logout-actions{display:flex;gap:12px;margin-top:8px}
+.logout-actions a{display:inline-block;padding:10px 18px;border-radius:var(--btn-radius);text-decoration:none;font-weight:700}
+.logout-actions a.primary{background:var(--accent);color:#fff}
+.logout-actions a.ghost{background:transparent;border:1px solid rgba(15,23,42,.06);color:var(--muted)}
+.logout-actions a:focus{outline:3px solid rgba(99,102,241,.18);outline-offset:2px}
+
+@media (max-width:420px){
+    .logout-container{padding:18px}
+    .logout-actions{flex-direction:column;width:100%}
+    .logout-actions a{width:100%;text-align:center}
+}
+
+/* Keep selectors used by logout template: .logout-container, .logout-actions, h2, p, a */
